@@ -1,24 +1,3 @@
-<style>
-table {
-  border-collapse: collapse;
-  width: 100%;
-  font-size: 15px;
-  color: #333333;
-}
-table th {
-  background-color: #2F4F4F;
-  color: #ffffff;
-  padding: 8px;
-  text-align: left;
-}
-table td {
-  padding: 8px;
-}
-table tr:nth-child(even) { background-color: #f9f9f9; }
-table tr:nth-child(odd)  { background-color: #ffffff; }
-table tr:hover { background-color: #e6f2ff; }
-</style>
-
 # Data Engineering Interview Questions
 
 ## Question 1: Schema Evolution vs. Performance Trade-offs
